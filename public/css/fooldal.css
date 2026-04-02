@@ -1,0 +1,233 @@
+
+
+.felhasznalo {
+    font-size: 32px;
+    font-weight: 700;
+    color: #16181a;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    text-align: center;
+    font-family: "DM Serif Text", serif;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    background: none;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+    margin: 2.2% 0 2% 0;
+    padding: 15px 0;
+}
+
+.main-content {
+    text-align: center;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.main-content input[type="text"],
+.main-content textarea {
+    width: 30%;
+    max-width: 300px;
+    font-size: 16px;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-family: 'Noto Serif', serif;
+    box-sizing: border-box;
+    resize: vertical;
+    outline: none;
+}
+
+.main-content input[type="text"]:focus,
+.main-content textarea:focus {
+    border: 2px solid black;
+    box-shadow: none;
+    outline: none;
+}
+
+.main-content button {
+    width: 12%;
+    max-width: 200px;
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #ffffff;
+    background-color: #2a2828;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.main-content button:hover,
+.main-content button:focus {
+    background-color: #16181a;
+    border-color: #000;
+    outline: none;
+}
+
+.beiras-container {
+    width: 40%;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.beiras-cim {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-family: 'Noto Serif', serif;
+    padding: 0 10%;
+}
+
+.beiras-blokk {
+    width: 100%;
+    font-size: 18px;
+    border-bottom: 2px solid black;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.beiras-blokk p {
+    margin: 3px 0;
+    padding: 0 10%;
+}
+
+.uj-beiras-cim {
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Noto Serif', serif;
+    padding: 0 10%;
+    margin-top: 3%;
+}
+
+.uj-beiras-form {
+    padding-left: 10%;
+    padding-right: 10%;
+    width: 100%;
+}
+
+.uj-beiras-form textarea {
+    width: 100%;
+    max-width: 100%;
+    font-family: 'Noto Serif', serif;
+    font-size: 18px;
+    text-align: left;
+    margin-top: 3%;
+}
+
+.uj-beiras-form button {
+    width: 100%;
+    max-width: 300px;
+}
+
+.login {
+    margin-top: 3%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.regisztraltal {
+    margin: 0;
+    color: #ffffff;
+}
+
+
+
+
+/* Tablet */
+@media (max-width: 1050px) {
+    .main-content button {
+        width: 20%;
+        padding: 12px 25px;
+    }
+
+    .uj-beiras-form button {
+        width: 100%;
+        max-width: 250px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/* Mobil */
+@media (max-width: 850px) {
+    .main-content input[type="text"],
+    .main-content textarea {
+        width: 80%;
+    }
+
+    .main-content button {
+        width: 40%;
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    .beiras-container {
+        width: 80%;
+    }
+
+    .beiras-blokk {
+        font-size: 16px;
+    }
+
+    .beiras-cim,
+    .beiras-blokk p,
+    .uj-beiras-cim,
+    .uj-beiras-form {
+        padding: 0 4%;
+    }
+
+    .uj-beiras-form textarea {
+        width: 100%;
+        font-size: 16px;
+        margin-top: 5%;
+    }
+
+    .uj-beiras-form button {
+        width: 100%;
+        margin-top: -2%;
+    }
+}
+
+/* Kis mobil */
+@media (max-width: 600px) {
+    .main-content button {
+        width: 60%;
+        padding: 8px 15px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 639px) {
+    .nav-right .hidden.sm\:flex {
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .menu-toggle {
+        display: none;
+    }
+    .main-menu {
+        display: none !important;
+    }
+}
+
+@media (min-width: 1025px) {
+    .menu-toggle {
+        display: none;
+    }
+    .main-menu {
+        display: block !important;
+    }
+}

@@ -1,0 +1,103 @@
+/* public/css/cards.css */
+
+/* Alap body stílus */
+body {
+    background-color: #ffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Kártyák konténere */
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 10px;
+}
+
+/* Kártya alap */
+.card {
+    background-color: #ffff;
+    border: 3px solid #ccc; /* vastagabb keret */
+    width: 250px; 
+    min-height: 250px; /* kicsit magasabb, hogy az ikon férjen */
+    padding: 15px;
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* felülről induljon */
+    align-items: center;
+    text-align: center;
+    overflow: hidden; /* ne lógjon ki a felcsúszó tartalom */
+    padding-top: 20px; /* biztosítja, hogy az ikon látszódjon */
+}
+
+/* Ikon a kártya tetején, nagy és animálható */
+.card::before {
+    content: "";
+    display: block;
+    width: 80px;       /* nagyobb ikon */
+    height: 80px;      /* nagyobb ikon magasság */
+    background-image: url('/images/121-1215004_graduation-icon-png-image-college-student-icon-png-removebg-preview.png');
+    background-size: contain;  /* arányos méretezés */
+    background-repeat: no-repeat;
+    background-position: center top; /* biztosítja, hogy a kép teteje látszódjon */
+    margin-bottom: 10px; /* távolság a név alatt */
+    transition: transform 0.3s ease, opacity 0.3s ease; /* animáció */
+
+    /* Alapból lejjebb helyezve */
+    transform: translateY(30px);
+}
+
+/* Név és dátum stílus */
+.card h3,
+.card p {
+    margin: 0;
+    padding: 0;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+
+    /* Alapból lejjebb */
+    transform: translateY(30px);
+}
+
+/* Teljesítve gomb alapból rejtve, lent és láthatatlan */
+.done-button {
+    background-color: red; /* szín változatlan */
+    color: white;
+    border: none;
+    padding: 8px 10px;
+    cursor: pointer;
+    font-weight: bold;
+    opacity: 0;
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translate(-50%, 20px); /* lent eltolva */
+    transition: all 0.3s ease; /* animáció */
+}
+
+/* Hover: ikon, név és dátum felcsúszik együtt */
+.card:hover::before,
+.card:hover h3,
+.card:hover p {
+    transform: translateY(-10px); /* felcsúszás */
+    opacity: 0.7; /* opcionális halványulás */
+}
+
+/* Hover: gomb felcsúszik és látható lesz */
+.card:hover .done-button {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+/* Kártya cím és dátum közti távolság */
+.card h3 {
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 14px;
+    margin-bottom: 15px; /* a gombtól való távolság */
+}
